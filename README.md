@@ -2,7 +2,7 @@
 
 > Automated, quality-gated integration of public grant data into a governed data platform · **2023** · Databricks pipeline
 
-**Role at the time:** Staff Data Engineer · *(2023)*
+**Role at the time:** Assistant Director, Data Engineer (Staff-level IC) · Moody's · *(2023)*
 **Type:** Portfolio case study — architecture & approach are representative; production code is proprietary.
 
 ---
@@ -64,7 +64,7 @@ flowchart LR
 
 ## Where this sits in my journey
 
-Part of my journey toward **Data & AI Platform Engineer** — the **2023 Databricks production-pipeline** stage, as a **Staff Data Engineer**.
+Part of my journey toward **Staff Data Engineer**: the **2023 Quality & governance** stage, as **Assistant Director, Data Engineer (Staff-level IC)** at Moody's.
 
 ⏮ prev: [customs-trade-analytics-databricks-pyspark](https://github.com/kamalakarpeta/customs-trade-analytics-databricks-pyspark) · ⏭ next: [financial-research-rag-databricks-genai](https://github.com/kamalakarpeta/financial-research-rag-databricks-genai)
 Full journey: https://kamalakarpeta.github.io
